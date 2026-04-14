@@ -2,7 +2,7 @@
 
 🚀 AI / ML Engineer specializing in **Generative AI, LLMs, RAG pipelines, and MLOps**  
 🌍 Experience across **AWS, Azure, and GCP**  
-🏢 Currently at **EPAM Systems (USA)**
+
 
 ---
 
